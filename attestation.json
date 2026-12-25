@@ -1,9 +1,9 @@
 {
   "pluginId": "neodex.themeterminal",
   "repo": "NDesumeur/neodex-plugin-theme-terminal",
-  "version": "1.0.0",
-  "sha256": "eb69541a26f86d89a4c0d72f40d483dc18cfadf465ab6b154f54e51a4a4fa41c",
-  "approvedAt": "2026-11-22T19:05:25.555Z",
+  "version": "1.1.0",
+  "sha256": "01d35d6eb503ba349b4b651bc55ee48557afbebd6129a53bcbd8a99f6a0d8d50",
+  "approvedAt": "2026-12-25T02:28:41.876Z",
   "neobase": ">=4.1.0",
-  "signature": "ebEgd1Y+F/+WlUaeyQssDJj7gv4kVLFjAdV2btP/x9ttNCkEvNaw02ru3Q6LuXcOFO4+IlawaRUqrkEl7FKxBg=="
+  "signature": "gV7aCpCH7fmVck6ts3zfEXEKQRZRW2SXW8Yo3Fk3xo3s1PhPsyxBiNu2DFiVgN7XUpUZbQcnUD6+2alM9gRJDA=="
 }
