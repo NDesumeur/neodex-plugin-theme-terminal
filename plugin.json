@@ -1,7 +1,7 @@
 {
   "id": "neodex.themeterminal",
   "name": "Thème Terminal",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "author": "NDesumeur",
   "icon": "icon.png",
   "neobase": ">=4.1.0",
@@ -30,7 +30,9 @@
       "light": "#b4ffc8",
       "third": "#ffd23f",
       "lift": 0.6,
-      "about": "Écran à phosphore vert : une seule police de console, du texte qui luit, un balayage marqué."
+      "about": "Écran à phosphore vert : une seule police de console, du texte qui luit, un balayage marqué.",
+      "css": "terminal.css",
+      "taskbar": "terminal-barre.css"
     }
   ]
 }
